@@ -12,7 +12,7 @@ Live preview ready for **GitHub Pages**, **Vercel**, or **Netlify**.
 - **Dark / Light Theme Toggle**: Seamless transition with local storage persistence.
 - **Dynamic Typing Subtitle**: Highlights core tech competencies dynamically.
 - **Projects Showcase & Interactive Modals**:
-  - *Byndoor - A Heaven of Natural Beauty* (Tourism Web Application - PHP/SQL/JS).
+  - *Byndoor - A Haven of Natural Beauty* (Tourism Web Application - PHP/SQL/JS).
   - *Hospital Appointment Booking System* (Desktop Application - JavaFX/FXML).
 - **Interactive Skills Filter**: One-click toggling between All, Technical & Dev, and Professional & Soft Skills.
 - **Education Timeline**: Vertical progress timeline highlighting BCA (CGPA 8.0), PUC, and SSLC.

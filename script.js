@@ -196,7 +196,7 @@ function initSkillFilters() {
 const projectData = {
   byndoor: {
     tag: 'Web Application • Full Stack',
-    title: 'Byndoor - A Heaven of Natural Beauty',
+    title: 'Byndoor - A Haven of Natural Beauty',
     description: 'A dedicated tourism-based web application developed to promote and showcase the picturesque natural beauty, temples, and tourist attractions of Byndoor, Udupi District, Karnataka.',
     features: [
       'Interactive catalog displaying scenic beaches (Ottinene Beach, Someshwara Beach), water sports, and historical heritage sites.',

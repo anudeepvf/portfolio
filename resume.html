@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anudeep V F - Resume (Updated)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    :root {
+      --primary: #1e293b;
+      --accent: #2563eb;
+      --text: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --bg: #ffffff;
+    }
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: #f1f5f9;
+      color: var(--text);
+      line-height: 1.5;
+      padding: 30px 15px;
+    }
+    .resume-wrapper {
+      max-width: 850px;
+      margin: 0 auto;
+      background: var(--bg);
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+    .action-bar {
+      max-width: 850px;
+      margin: 0 auto 20px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .back-btn, .print-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      border: none;
+    }
+    .back-btn {
+      background: #ffffff;
+      color: var(--primary);
+      border: 1px solid var(--border);
+    }
+    .back-btn:hover {
+      background: #f8fafc;
+      border-color: #cbd5e1;
+    }
+    .print-btn {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .print-btn:hover {
+      background: #1d4ed8;
+      transform: translateY(-1px);
+    }
+    .resume-container {
+      padding: 40px 48px;
+    }
+    header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+    .candidate-name {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: -0.5px;
+      margin-bottom: 6px;
+    }
+    .candidate-role {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .contact-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .contact-item a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .contact-item a:hover {
+      color: var(--accent);
+    }
+    section {
+      margin-bottom: 22px;
+    }
+    section:last-child {
+      margin-bottom: 0;
+    }
+    .section-heading {
+      font-size: 1.1rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--primary);
+      border-bottom: 1.5px solid var(--border);
+      padding-bottom: 6px;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .section-heading i {
+      color: var(--accent);
+      font-size: 1rem;
+    }
+    .objective-text {
+      font-size: 0.94rem;
+      color: var(--text);
+      line-height: 1.6;
+    }
+    /* Skills Grid */
+    .skills-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    .skills-table tr {
+      border-bottom: 1px dashed var(--border);
+    }
+    .skills-table tr:last-child {
+      border-bottom: none;
+    }
+    .skills-table td {
+      padding: 7px 0;
+      vertical-align: top;
+    }
+    .skills-category {
+      font-weight: 700;
+      color: var(--primary);
+      width: 28%;
+    }
+    .skills-value {
+      color: var(--text);
+    }
+    /* Project Items */
+    .project-entry {
+      margin-bottom: 16px;
+    }
+    .project-entry:last-child {
+      margin-bottom: 0;
+    }
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 4px;
+    }
+    .entry-title {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .entry-badge {
+      font-size: 0.82rem;
+      color: var(--accent);
+      font-weight: 600;
+      background: #eff6ff;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+    .entry-tech {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .bullet-list {
+      list-style-type: none;
+      padding-left: 0;
+    }
+    .bullet-list li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 0.9rem;
+      margin-bottom: 5px;
+      color: var(--text);
+    }
+    .bullet-list li::before {
+      content: "•";
+      color: var(--accent);
+      position: absolute;
+      left: 4px;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+    /* Education Table */
+    .edu-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    .edu-table th {
+      text-align: left;
+      background: #f8fafc;
+      padding: 8px 12px;
+      font-weight: 700;
+      color: var(--primary);
+      border-bottom: 2px solid var(--border);
+    }
+    .edu-table td {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text);
+    }
+    .edu-table tr:last-child td {
+      border-bottom: none;
+    }
+    .cgpa-highlight {
+      font-weight: 700;
+      color: var(--accent);
+    }
+    /* Certifications */
+    .cert-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 24px;
+    }
+    .cert-item {
+      font-size: 0.88rem;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .cert-item i {
+      color: #10b981;
+      font-size: 0.8rem;
+    }
+    /* Print Optimization */
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .action-bar {
+        display: none !important;
+      }
+      .resume-wrapper {
+        box-shadow: none;
+        border-radius: 0;
+        max-width: 100%;
+      }
+      .resume-container {
+        padding: 20px 25px;
+      }
+      .candidate-name {
+        font-size: 2rem;
+      }
+      section {
+        margin-bottom: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="action-bar">
+    <a href="index.html" class="back-btn">
+      <i class="fa-solid fa-arrow-left"></i> Back to Portfolio
+    </a>
+    <button class="print-btn" onclick="window.print()">
+      <i class="fa-solid fa-print"></i> Print / Save as PDF
+    </button>
+  </div>
+
+  <div class="resume-wrapper">
+    <div class="resume-container">
+      
+      <!-- HEADER -->
+      <header>
+        <h1 class="candidate-name">ANUDEEP V F</h1>
+        <div class="candidate-role">Software Developer | BCA Graduate (CGPA 8.0) | Python & Web Developer</div>
+        <div class="contact-row">
+          <span class="contact-item"><i class="fa-solid fa-location-dot"></i> Byndoor, Udupi, Karnataka - 576214</span>
+          <span class="contact-item"><i class="fa-solid fa-phone"></i> +91 9380523675</span>
+          <span class="contact-item"><i class="fa-solid fa-envelope"></i> <a href="mailto:anudeepvfbyndoor@gmail.com">anudeepvfbyndoor@gmail.com</a></span>
+          <span class="contact-item"><i class="fa-solid fa-globe"></i> <a href="https://anudeep-portfolio-5zp1.onrender.com" target="_blank">Portfolio Live</a></span>
+          <span class="contact-item"><i class="fa-brands fa-github"></i> <a href="https://github.com/anudeepvf" target="_blank">github.com/anudeepvf</a></span>
+        </div>
+      </header>
+
+      <!-- CAREER OBJECTIVE -->
+      <section>
+        <h2 class="section-heading"><i class="fa-solid fa-bullseye"></i> Professional Objective</h2>
+        <p class="objective-text">
+          Dedicated and goal-driven <strong>Bachelor of Computer Applications (BCA) Graduate (CGPA 8.0)</strong> with hands-on proficiency in <strong>Python, Java, and Full-Stack Web Technologies (HTML, CSS, JavaScript, PHP, SQL)</strong>. Eager to contribute to a collaborative software development team where I can build scalable, user-centric software applications, solve complex engineering problems, and grow continuously with high professional integrity.
+        </p>
+      </section>
+
+      <!-- SKILLS -->
+      <section>
+        <h2 class="section-heading"><i class="fa-solid fa-code"></i> Technical & Professional Skills</h2>
+        <table class="skills-table">
+          <tr>
+            <td class="skills-category">Programming Languages</td>
+            <td class="skills-value"><strong>Python</strong>, <strong>Java</strong>, <strong>PHP</strong>, <strong>JavaScript</strong>, <strong>SQL</strong></td>
+          </tr>
+          <tr>
+            <td class="skills-category">Web & UI Frameworks</td>
+            <td class="skills-value">HTML5, CSS3, Modern JavaScript, JavaFX, FXML, Scene Builder, Responsive Design</td>
+          </tr>
+          <tr>
+            <td class="skills-category">Databases & Cloud</td>
+            <td class="skills-value">MySQL / SQL, AWS Cloud Fundamentals (EC2, S3), Git & GitHub</td>
+          </tr>
+          <tr>
+            <td class="skills-category">Core Concepts</td>
+            <td class="skills-value">Object-Oriented Programming (OOP), Data Structures Basics, SDLC, Database Normalization</td>
+          </tr>
+          <tr>
+            <td class="skills-category">Professional Competencies</td>
+            <td class="skills-value">Analytical Problem-Solving, Teamwork & Leadership, Time Management, Technical Presentations (PPTs), Detail Orientation, Fast Typing, Rapid Adaptability</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- PROJECTS -->
+      <section>
+        <h2 class="section-heading"><i class="fa-solid fa-laptop-code"></i> Technical Projects</h2>
+        
+        <!-- Project 1 -->
+        <div class="project-entry">
+          <div class="entry-header">
+            <span class="entry-title">Byndoor - A Haven of Natural Beauty (Tourism Web Application)</span>
+            <span class="entry-badge">Full-Stack Web</span>
+          </div>
+          <div class="entry-tech">Tech Stack: HTML5, CSS3, JavaScript, PHP, MySQL</div>
+          <ul class="bullet-list">
+            <li>Architected and developed a full-stack responsive tourism web application promoting cultural, scenic, and beach destinations across Byndoor, Udupi.</li>
+            <li>Engineered PHP backend endpoints to dynamically query destination catalogs, handle tourist inquiry submissions, and manage feedback loops.</li>
+            <li>Designed and structured relational SQL database schemas for optimized storage of attractions, visitor queries, and geographical data.</li>
+            <li>Created an intuitive, accessible client-side UI using semantic HTML5, CSS Grid/Flexbox, and JavaScript interactivity.</li>
+          </ul>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-entry">
+          <div class="entry-header">
+            <span class="entry-title">Hospital Appointment Booking System</span>
+            <span class="entry-badge">Java Desktop Application</span>
+          </div>
+          <div class="entry-tech">Tech Stack: Java, JavaFX, FXML, Object-Oriented Programming (OOP)</div>
+          <ul class="bullet-list">
+            <li>Developed an interactive desktop management software to streamline patient appointment scheduling and doctor time-slot allocations.</li>
+            <li>Implemented Model-View-Controller (MVC) architectural separation utilizing FXML for the GUI layout and Java controllers for business logic.</li>
+            <li>Formulated scheduling algorithms with time-conflict validation to prevent double-booking of doctors and minimize clinical wait times.</li>
+            <li>Incorporated robust input sanitation, error handling dialogs, and persistent record tracking for patient consultations.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS -->
+      <section>
+        <h2 class="section-heading"><i class="fa-solid fa-certificate"></i> Verified Certifications</h2>
+        <div class="cert-list">
+          <div class="cert-item"><i class="fa-solid fa-circle-check"></i> <span><strong>AWS Industrial Training Certificate</strong> – Cloud Architecture & Core Services</span></div>
+          <div class="cert-item"><i class="fa-solid fa-circle-check"></i> <span><strong>AWS Internship Certificate</strong> – Practical Cloud Deployment & Management</span></div>
+          <div class="cert-item"><i class="fa-solid fa-circle-check"></i> <span><strong>Artificial Intelligence & Machine Learning</strong> – Fundamentals & Python Data Modeling</span></div>
+          <div class="cert-item"><i class="fa-solid fa-circle-check"></i> <span><strong>TCS iON Career Edge</strong> – Young Professional (Corporate Etiquette & Team Dynamics)</span></div>
+          <div class="cert-item"><i class="fa-solid fa-circle-check"></i> <span><strong>TCS iON Career Edge</strong> – IT for Non-IT (Software Engineering Lifecycle & IT Systems)</span></div>
+          <div class="cert-item"><i class="fa-solid fa-circle-check"></i> <span><strong>Unnati Foundation Certification</strong> – Professional Workplace Readiness & Leadership</span></div>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section>
+        <h2 class="section-heading"><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+        <table class="edu-table">
+          <thead>
+            <tr>
+              <th>Qualification</th>
+              <th>Institution</th>
+              <th>Year</th>
+              <th>Score / CGPA</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Bachelor of Computer Applications (BCA)</strong></td>
+              <td>Shree Guru Sudhindra College, Bhatkal</td>
+              <td>2022 - 2025</td>
+              <td class="cgpa-highlight">CGPA: 8.0 / 10</td>
+            </tr>
+            <tr>
+              <td>Pre-University Course (PUC)</td>
+              <td>Government Pre-University College, Byndoor</td>
+              <td>2020 - 2022</td>
+              <td>67.33%</td>
+            </tr>
+            <tr>
+              <td>SSLC (Class X)</td>
+              <td>Government Junior College, Byndoor</td>
+              <td>2020</td>
+              <td>64.32%</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+    </div>
+  </div>
+
+</body>
+</html>
