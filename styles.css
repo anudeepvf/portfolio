@@ -1259,12 +1259,7 @@ a {
 }
 
 .timeline-score-box {
-  background: var(--bg-secondary);
-  border: 1px solid var(--border-color);
-  padding: 8px 16px;
-  border-radius: var(--radius-md);
-  text-align: center;
-  flex-shrink: 0;
+  display: none !important;
 }
 
 .score-num {
