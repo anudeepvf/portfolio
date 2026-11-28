@@ -15,7 +15,7 @@ Live preview ready for **GitHub Pages**, **Vercel**, or **Netlify**.
   - *Byndoor - A Haven of Natural Beauty* (Tourism Web Application - PHP/SQL/JS).
   - *Hospital Appointment Booking System* (Desktop Application - JavaFX/FXML).
 - **Interactive Skills Filter**: One-click toggling between All, Technical & Dev, and Professional & Soft Skills.
-- **Education Timeline**: Vertical progress timeline highlighting BCA (CGPA 8.0), PUC, and SSLC.
+- **Education Timeline**: Vertical progress timeline highlighting BCA, PUC, and SSLC.
 - **Verified Certifications Grid**: TCS iON, AWS Industrial & Internship, AI/ML, and Unnati Foundation.
 - **Direct Contact Panel**:
   - One-click copy email button with toast feedback.
